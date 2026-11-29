@@ -22,12 +22,12 @@ export const hosts = [
 
 // Event details displayed on the landing page.
 export const eventPromotion = {
-  date: 'Wednesday, 25 November 2026',
-  dateLabel: 'WED 25TH NOV, 2026',
+  date: 'Wednesday, 2 December 2026',
+  dateLabel: 'WED 2ND DEC, 2026',
   venue: '0808 Lagos',
   time: '8:00 PM — 2:00 AM',
   entry: 'RSVP & Table Reservations Only',
-  artists: ['UNCLE BUBU', 'SEYI DURETTI', 'ZULU TEBEDA'],
+  artists: ['SEYI DURETTI', 'UNCLE BUBU'],
   bookingPath: '/reserve-section',
   calendarPath: '/solace.ics',
 };

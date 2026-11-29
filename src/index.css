@@ -5,11 +5,12 @@
 }
 
 :root {
-  --black: #292929;
-  --ink: #202020;
-  --accent: #f9d548;
+  --black: #876e63;
+  --ink: #59433b;
+  --accent: #f1eddf;
   --white: #f4f1e8;
-  --display: 'Rubik Dirt', Impact, sans-serif;
+  --display: 'Anton', Impact, sans-serif;
+  --artist: 'Road Rage', 'Bebas Neue', sans-serif;
   --condensed: 'Bebas Neue', 'Arial Narrow', sans-serif;
 }
 
