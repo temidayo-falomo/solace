@@ -5,12 +5,13 @@
 }
 
 :root {
-  --black: #876e63;
-  --ink: #59433b;
-  --accent: #f1eddf;
-  --white: #f4f1e8;
+  --black: #292929;
+  --ink: #181818;
+  --accent: #ff3035;
+  --white: #f4f4f4;
+  --blue: #719aff;
   --display: 'Anton', Impact, sans-serif;
-  --artist: 'Road Rage', 'Bebas Neue', sans-serif;
+  --artist: 'Anton', Impact, sans-serif;
   --condensed: 'Bebas Neue', 'Arial Narrow', sans-serif;
 }
 

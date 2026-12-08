@@ -21,8 +21,8 @@
 .table-section strong{display:block;font-size:11px}
 .table-section small{font-size:10px;color:#f2f2f2}
 .table-buttons{display:flex;gap:6px}
-.table-buttons button{width:40px;height:40px;border:1px solid #f1eddf80;background:transparent;color:var(--accent);font-size:11px;font-weight:800;cursor:pointer}
-.table-buttons button:hover{background:#f1eddf22}
+.table-buttons button{width:40px;height:40px;border:1px solid #ff303580;background:transparent;color:var(--accent);font-size:11px;font-weight:800;cursor:pointer}
+.table-buttons button:hover{background:#ff303522}
 .table-buttons button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--black)}
 .selection-summary{margin-top:25px;display:flex;flex-direction:column;gap:8px}
 .selection-summary small{font-size:9px;font-weight:800;letter-spacing:.1em;color:var(--accent)}
@@ -34,9 +34,9 @@
 .reserve-action:disabled{background:#ffffff12;color:#f2f2f2;border-color:#ffffff30;cursor:default;opacity:.5}
 .final-note{text-align:center;font-size:10px;margin-bottom:0}
 .reserve-page :is(a,button):focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-.reserve-page .lounge-plate{border-color:#f1eddf55}
+.reserve-page .lounge-plate{border-color:#ff303555}
 .reserve-page .lounge-plate h3{font-family:var(--condensed);color:var(--accent)}
-.reserve-page .lounge-controls button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:#f1eddf1a}
+.reserve-page .lounge-controls button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:#ff30351a}
 @keyframes table-sheet-in{from{transform:translateX(100%);opacity:.5}to{transform:translateX(0);opacity:1}}
 @media(prefers-reduced-motion:reduce){.table-sheet[open]{animation:none}}
 @media(max-width:600px){.reserve-nav{min-height:64px;padding:12px 16px;gap:12px}.reserve-nav .wordmark{font-size:34px}.reserve-nav>a:nth-child(2){font-size:0}.reserve-nav>a:nth-child(2)::after{content:'← Back';font-size:11px}.open-table-sheet{padding:11px 12px}.reservation-panel{padding:72px 24px 24px}}

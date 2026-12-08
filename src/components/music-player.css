@@ -10,9 +10,9 @@
   align-items: center;
   gap: 10px;
   padding: 8px 18px 8px 8px;
-  border: 1px solid #f1eddf80;
+  border: 1px solid #ff303580;
   border-radius: 40px;
-  background: #59433bf5;
+  background: #181818f5;
   color: var(--white);
   box-shadow: 0 6px 24px #0006;
   font-family: inherit;
