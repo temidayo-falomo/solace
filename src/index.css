@@ -7,11 +7,11 @@
 :root {
   --black: #292929;
   --ink: #181818;
-  --accent: #ff3035;
+  --accent: #ffffff;
   --white: #f4f4f4;
-  --blue: #719aff;
-  --display: 'Anton', Impact, sans-serif;
-  --artist: 'Anton', Impact, sans-serif;
+  --blue: #ffe39a;
+  --display: 'Inter Tight', Arial, sans-serif;
+  --artist: 'Inter Tight', Arial, sans-serif;
   --condensed: 'Bebas Neue', 'Arial Narrow', sans-serif;
 }
 
@@ -43,3 +43,5 @@ a {
 }
 
 html{scroll-padding-top:20px} body{font-family:Arial,Helvetica,sans-serif} ::selection{background:var(--accent);color:var(--black)}
+
+body{background:radial-gradient(ellipse at 45% 0%,#ffe66c 0%,transparent 52%),linear-gradient(155deg,#ffba37 0%,#ff922f 48%,#f55259 100%);color:#482715}

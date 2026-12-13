@@ -44,7 +44,7 @@ function App() {
       <section className="hero" aria-labelledby="event-title">
         <div className="hero-eyebrow">
           <span>LAGOS, LET’S GET TOGETHER.</span>
-          <span>09.12.26 / DECEMBER 2026</span>
+          <span>16.12.26 / DECEMBER 2026</span>
         </div>
         <h1 id="event-title">SOLACE</h1>
         <div className="event-strip">
@@ -53,7 +53,7 @@ function App() {
           <span>8PM—2AM</span>
         </div>
         <div className="hero-art">
-          <div className="poster-portraits" role="img" aria-label="Blue halftone triptych from the Solace 9 December poster." />
+          <div className="poster-portraits" role="img" aria-label="White halftone triptych on a golden orange background from the Solace 16 December poster." />
           <a className="art-cta" href="#rsvp">
             <span>
               YOUR MIDWEEK
@@ -135,7 +135,7 @@ function App() {
         <a className="small-wordmark" href="#">
           SOLACE
         </a>
-        <span>WED 09.12.26 / LAGOS</span>
+        <span>WED 16.12.26 / LAGOS</span>
         <a href="#event-title">BACK TO TOP ↑</a>
       </footer>
       <MusicPlayer />
