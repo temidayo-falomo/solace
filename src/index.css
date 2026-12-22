@@ -7,11 +7,11 @@
 :root {
   --black: #292929;
   --ink: #181818;
-  --accent: #ffffff;
-  --white: #f4f4f4;
-  --blue: #ffe39a;
-  --display: 'Inter Tight', Arial, sans-serif;
-  --artist: 'Inter Tight', Arial, sans-serif;
+  --accent: #e5f1de;
+  --white: #e5f1de;
+  --blue: #e5f1de;
+  --display: 'Anton', Impact, sans-serif;
+  --artist: 'Anton', Impact, sans-serif;
   --condensed: 'Bebas Neue', 'Arial Narrow', sans-serif;
 }
 
@@ -42,6 +42,6 @@ a {
   text-decoration: none;
 }
 
-html{scroll-padding-top:20px} body{font-family:Arial,Helvetica,sans-serif} ::selection{background:var(--accent);color:var(--black)}
+html{scroll-padding-top:20px} body{font-family:Arial,Helvetica,sans-serif} ::selection{background:var(--accent);color:#e13131}
 
-body{background:radial-gradient(ellipse at 45% 0%,#ffe66c 0%,transparent 52%),linear-gradient(155deg,#ffba37 0%,#ff922f 48%,#f55259 100%);color:#482715}
+body{background:#e13131;color:#e5f1de}

@@ -37,5 +37,17 @@
 .music-player-credit > span { font-size: 10px; color: #f2f2f2; }
 .music-player-error { display: block; font-size: 11px; max-width: 240px; }
 .music-player-error:not(:empty) { margin-top: 6px; padding: 7px 10px; border-radius: 8px; background: var(--black); }
-body:has(.reserve-page) .music-player { bottom: calc(110px + env(safe-area-inset-bottom)); }
+body:has(.reserve-page) .music-player {
+  top: calc(84px + env(safe-area-inset-top));
+  right: max(16px, env(safe-area-inset-right));
+  bottom: auto;
+}
+@media (min-width: 901px) {
+  body:has(.reserve-page) .music-player { right: calc(min(400px, 38vw) + 16px); }
+}
+@media (max-width: 600px) {
+  body:has(.reserve-page) .music-player { top: calc(74px + env(safe-area-inset-top)); }
+  body:has(.reserve-page) .music-player-credit { display: none; }
+  body:has(.reserve-page) .music-player > button { padding: 6px; }
+}
 @media print { .music-player { display: none; } }
